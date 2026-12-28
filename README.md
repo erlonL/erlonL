@@ -1,4 +1,4 @@
-I build **data and AI systems** that turn messy information into useful products.
+I build **Data & AI** systems that turn messy information into useful products.
 
 Currently working at **Zoox Smart Data** and a Data Science & AI graduate from UFPB. 
 
